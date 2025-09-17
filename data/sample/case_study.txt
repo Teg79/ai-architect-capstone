@@ -1,0 +1,4 @@
+Case Study: 58-year-old with Hypertension and Type 2 Diabetes
+
+Patient presents with BP 148/92 mmHg and A1c 8.1%. No prior ASCVD. eGFR 70 mL/min/1.73 m², potassium 4.5 mmol/L.
+Management considerations: Initiate ACE inhibitor, continue metformin, consider SGLT2 inhibitor for renal and cardiovascular protection, reinforce lifestyle interventions, and set BP target <130/80 mmHg.

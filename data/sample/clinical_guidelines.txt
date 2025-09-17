@@ -1,0 +1,8 @@
+Clinical Guidelines Overview
+
+- Hypertension: Target blood pressure <130/80 mmHg for most adults; first-line therapies include thiazide diuretics, ACE inhibitors, ARBs, or calcium channel blockers.
+- Type 2 Diabetes: Lifestyle modification plus metformin first-line; consider SGLT2 inhibitors or GLP-1 receptor agonists for cardiovascular or renal benefit.
+- Dyslipidemia: High-intensity statins for ASCVD; LDL-C reduction targets depend on risk; consider ezetimibe or PCSK9 inhibitors if needed.
+- Vaccinations: Annual influenza vaccination, pneumococcal vaccines for older adults and high-risk groups, COVID-19 per local guidance.
+
+Clinical notes should emphasize shared decision-making, contraindications, and monitoring (renal function, electrolytes, A1c, lipids).

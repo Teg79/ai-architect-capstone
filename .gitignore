@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Python tooling caches
+.pytest_cache/
+.coverage
+coverage.xml
+.mypy_cache/
+ruff_cache/
+
+# Environment files
+.env
+.env.*.local
+*.env
+
+# Data (runtime) - keep sample data
+data/raw/
+data/parsed/
+data/index/
+
+# Config state and credentials
+config/state.json
+config/credentials/token.json
+config/credentials/credentials.json
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# FAISS artifacts (if placed elsewhere)
+*.faiss
+store.jsonl
+dim.json
+
+# Streamlit
+.streamlit/
+.cache/
+
+config/credentials/token_upload.json
